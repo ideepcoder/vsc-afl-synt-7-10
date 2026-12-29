@@ -1,0 +1,104 @@
+{
+  "$schema": "vscode://schemas/color-theme",
+  "name": "AmiBroker Dark (AFL 7.10)",
+  "type": "dark",
+  "colors": {
+    "editor.background": "#000000",
+    "editor.foreground": "#EDEDED",
+    "editorLineNumber.foreground": "#666666",
+    "editorLineNumber.activeForeground": "#CCCCCC",
+    "editorCursor.foreground": "#FFFFFF",
+    "editor.selectionBackground": "#264F78",
+    "editor.lineHighlightBackground": "#141414",
+    "editorBracketMatch.background": "#2A2A2A",
+    "editorBracketMatch.border": "#E6D800"
+  },
+  "tokenColors": [
+    {
+      "name": "Comments (// and /* */)",
+      "scope": [
+        "comment.line.double-slash.afl",
+        "comment.block.afl",
+        "punctuation.definition.comment.afl",
+        "comment"
+      ],
+      "settings": {
+        "foreground": "#00B000"
+      }
+    },
+    {
+      "name": "Built-in AFL Functions",
+      "scope": [
+        "support.function.afl",
+        "support.function"
+      ],
+      "settings": {
+        "foreground": "#5C9DFF"
+      }
+    },
+    {
+      "name": "Numbers, Built-in Price/Reserved Arrays, and Constants",
+      "scope": [
+        "constant.numeric.afl",
+        "constant.numeric.hex.afl",
+        "constant.numeric.float.afl",
+        "constant.numeric.integer.afl",
+        "variable.language.afl",
+        "constant.language.afl",
+        "constant.numeric",
+        "variable.language",
+        "constant.language"
+      ],
+      "settings": {
+        "foreground": "#FF33CC"
+      }
+    },
+    {
+      "name": "Strings",
+      "scope": [
+        "string.quoted.double.afl",
+        "string.quoted.other.lt-gt.include.afl",
+        "string"
+      ],
+      "settings": {
+        "foreground": "#E07820"
+      }
+    },
+    {
+      "name": "String Escape Sequences",
+      "scope": [
+        "constant.character.escape.afl"
+      ],
+      "settings": {
+        "foreground": "#FFA657"
+      }
+    },
+    {
+      "name": "Keywords, Preprocessor Directives, and Logical Operators",
+      "scope": [
+        "keyword.control.afl",
+        "keyword.declaration.afl",
+        "keyword.control.directive.afl",
+        "keyword.operator.logical.word.afl",
+        "keyword"
+      ],
+      "settings": {
+        "foreground": "#E6D800"
+      }
+    },
+    {
+      "name": "Operators and Punctuation",
+      "scope": [
+        "keyword.operator.symbol.afl",
+        "punctuation.section.braces.afl",
+        "punctuation.section.parens.afl",
+        "punctuation.section.brackets.afl",
+        "punctuation.separator.afl",
+        "punctuation"
+      ],
+      "settings": {
+        "foreground": "#EDEDED"
+      }
+    }
+  ]
+}

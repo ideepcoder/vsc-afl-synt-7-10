@@ -1,0 +1,9 @@
+Broker.chm
+*.chm
+*.vsix
+*.code-workspace
+install.ps1
+sample.afl
+.gitignore
+.vscodeignore
+.git/**

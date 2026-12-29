@@ -1,0 +1,71 @@
+/*
+ * Sample AmiBroker Formula Language (AFL 7.10) script
+ * Used to verify VSC-AFL-SYNT-7.10 syntax highlighting, bracket matching, and { } folding.
+ */
+
+#pragma nocache
+#include <Formulas\Custom\MyHelpers.afl>
+#include_once "common_utils.afl"
+
+_SECTION_BEGIN("Volatility Breakout System");
+
+// User parameters (built-in functions in light blue, strings in orange, numbers/constants in magenta)
+useFilter = ParamToggle("Enable Trend Filter", "No|Yes", 1);
+atrPeriod = Param("ATR Period", 14, 5, 50, 1);
+mult      = Param("ATR Multiplier", 2.0, 0.5, 5.0, 0.25);
+
+// Built-in arrays & functions
+priceAvg  = Avg;
+trueRange = ATR(atrPeriod);
+prevClose = Ref(C, -1);
+newDay    = DateNum() != Ref(DateNum(), -1);
+dayVolSum = SumSince(newDay, V);
+
+// User-defined function with { } code folding
+function CalcBand(srcArray, offsetArray, factor)
+{
+    local result;
+    result = srcArray + (offsetArray * factor);
+
+    for (i = 0; i < BarCount; i++)
+    {
+        if (i == 0 OR IsNull(result[i]))
+        {
+            result[i] = srcArray[i];
+        }
+        else if (NOT useFilter AND O[i] > H[i - 1])
+        {
+            result[i] = Max(result[i], L[i]);
+        }
+    }
+
+    return result;
+}
+
+procedure LogSignal(label, val)
+{
+    _TRACEF("%s -> %.2f", label, val);
+}
+
+upperBand = CalcBand(priceAvg, trueRange, mult);
+trendOk   = IIf(useFilter, C > EMA(Close, 50), True);
+
+// Reserved trading variables & constants
+Buy   = Cross(C, upperBand) AND trendOk AND dayVolSum > 100000;
+Sell  = Cross(EMA(C, 20), C) OR C < Ref(L, -3);
+Short = False;
+Cover = Null;
+
+PositionSize = -10; // 10% of equity (spsPercentOfEquity)
+SetBacktestMode(backtestRegular);
+TimeFrameSet(inDaily);
+dailyHigh = H;
+TimeFrameRestore();
+
+Plot(C, "Close", colorDefault, styleCandle);
+Plot(upperBand, "Upper Band", colorBrightGreen, styleLine | styleThick);
+PlotShapes(IIf(Buy, shapeUpArrow, shapeNone), colorGreen, 0, L, -12);
+
+Title = StrFormat("{{NAME}} - O: %.2f H: %.2f L: %.2f C: %.2f | ATR: %.2f", O, H, L, C, trueRange);
+
+_SECTION_END();

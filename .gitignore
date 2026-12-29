@@ -1,0 +1,11 @@
+# Proprietary AmiBroker help file - DO NOT commit to public repos
+Broker.chm
+*.chm
+
+# Packaged VSIX archives (attach to GitHub Releases instead)
+*.vsix
+
+# Local workspace / OS files
+*.code-workspace
+.DS_Store
+Thumbs.db

@@ -1,0 +1,167 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "AmiBroker Formula Language (AFL 7.10)",
+  "scopeName": "source.afl",
+  "fileTypes": [
+    "afl"
+  ],
+  "patterns": [
+    {
+      "include": "#comments"
+    },
+    {
+      "include": "#preprocessor"
+    },
+    {
+      "include": "#strings"
+    },
+    {
+      "include": "#numbers"
+    },
+    {
+      "include": "#keywords"
+    },
+    {
+      "include": "#builtin-functions"
+    },
+    {
+      "include": "#reserved-variables"
+    },
+    {
+      "include": "#builtin-constants"
+    },
+    {
+      "include": "#operators-and-punctuation"
+    }
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [
+        {
+          "name": "comment.block.afl",
+          "begin": "/\\*",
+          "end": "\\*/",
+          "captures": {
+            "0": {
+              "name": "punctuation.definition.comment.afl"
+            }
+          }
+        },
+        {
+          "name": "comment.line.double-slash.afl",
+          "match": "//.*$"
+        }
+      ]
+    },
+    "preprocessor": {
+      "patterns": [
+        {
+          "match": "(?i)(#\\s*(?:include_once|include|pragma))\\b\\s*(<[^>]+>)?",
+          "captures": {
+            "1": {
+              "name": "keyword.control.directive.afl"
+            },
+            "2": {
+              "name": "string.quoted.other.lt-gt.include.afl"
+            }
+          }
+        }
+      ]
+    },
+    "strings": {
+      "patterns": [
+        {
+          "name": "string.quoted.double.afl",
+          "begin": "\"",
+          "end": "\"",
+          "patterns": [
+            {
+              "name": "constant.character.escape.afl",
+              "match": "\\\\."
+            }
+          ]
+        }
+      ]
+    },
+    "numbers": {
+      "patterns": [
+        {
+          "name": "constant.numeric.hex.afl",
+          "match": "\\b0[xX][0-9a-fA-F]+\\b"
+        },
+        {
+          "name": "constant.numeric.float.afl",
+          "match": "(?:\\b\\d+\\.\\d*(?:[eE][+-]?\\d+)?|\\B\\.\\d+(?:[eE][+-]?\\d+)?|\\b\\d+[eE][+-]?\\d+)\\b"
+        },
+        {
+          "name": "constant.numeric.integer.afl",
+          "match": "\\b\\d+\\b"
+        }
+      ]
+    },
+    "keywords": {
+      "patterns": [
+        {
+          "name": "keyword.control.afl",
+          "match": "\\b(?i:continue|default|return|switch|break|while|case|else|for|do|if)\\b"
+        },
+        {
+          "name": "keyword.declaration.afl",
+          "match": "\\b(?i:procedure|function|global|static|local)\\b"
+        },
+        {
+          "name": "keyword.operator.logical.word.afl",
+          "match": "\\b(?i:typeof|and|not|or)\\b"
+        }
+      ]
+    },
+    "builtin-functions": {
+      "patterns": [
+        {
+          "name": "support.function.afl",
+          "match": "\\b(?i:StaticVarGetRankedSymbols|StaticVarCompareExchange|EnableRotationalTrading|RequestMouseMoveRefresh|SetChartBkGradientFill|StaticVarGenerateRanks|GetCursorMouseButtons|GetPerformanceCounter|InternetGetStatusCode|SetCustomBacktestProc|CategoryRemoveSymbol|GfxSelectStockObject|PriceVolDistribution|GetBacktesterObject|GetExtraDataForeign|GetPlaybackDateTime|GetTradingInterface|GfxSelectHatchBrush|GfxSelectSolidBrush|HighestVisibleValue|InternetPostRequest|RequestTimedRefresh|AddMultiTextColumn|CategoryGetSymbols|CreateStaticObject|GetCategorySymbols|GetCursorXPosition|GetCursorYPosition|InternetReadString|InternetSetHeaders|LowestVisibleValue|OptimizerSetEngine|OptimizerSetOption|RestorePriceArrays|VoiceWaitUntilDone|CategoryAddSymbol|FirstVisibleValue|GfxSetOverlayMode|InternetSetOption|SetStopPrecedence|SparseInterpolate|TimeFrameCompress|TimeFrameGetPrice|BarsSinceCompare|EnableTextOutput|GetAsyncKeyState|GetFnDataForeign|GetRTDataForeign|GfxFillSolidRect|GfxSetCoordsMode|GuiSendKeyEvents|HighestSinceBars|InternetSetAgent|LastVisibleValue|StaticVarGetText|StaticVarSetText|TimeFrameRestore|CategoryGetName|CategorySetName|DateTimeConvert|GetChartBkColor|GetDatabaseName|GetScriptObject|GfxGetTextWidth|GfxGradientRect|GfxSetTextAlign|GfxSetTextColor|InternetOpenURL|InWatchListName|LinRegIntercept|LowestSinceBars|PlotTextSetFont|PlotVAPOverlayA|SetBacktestMode|SetBarFillColor|SetBarsRequired|SetChartBkColor|SetChartOptions|SetGradientFill|SetPositionSize|StaticVarRemove|TimeFrameExpand|XYChartAddPoint|_SECTION_BEGIN|AddSummaryRows|AddToComposite|CategoryCreate|DateTimeFormat|GetFormulaPath|GetLastOSError|PlotVAPOverlay|SetFormulaName|SetSortColumns|SetTradeDelays|SparseCompress|StaticVarCount|TrimResultRows|VoiceSetVolume|XYChartSetAxis|_DEFAULT_NAME|_PARAM_VALUES|_SECTION_NAME|AddRankColumn|AddTextColumn|DateTimeToStr|DaysSince1900|GetPriceStyle|GfxSelectFont|GfxSetBkColor|GuiSetVisible|InternetClose|SelectedValue|StaticVarInfo|StrToDateTime|TimeFrameMode|_SECTION_END|CategoryFind|ClipboardGet|ClipboardSet|CreateObject|DateTimeDiff|EnableScript|GetBaseIndex|GetExtraData|GfxDrawImage|GfxRectangle|GfxRoundRect|GfxSelectPen|GfxSetBkMode|GfxSetZOrder|GuiSetColors|HighestSince|IsContinuous|MxFromString|ParamTrigger|ShellExecute|SparseExpand|StaticVarAdd|StaticVarGet|StaticVarSet|TimeFrameSet|VoiceSetRate|AlmostEqual|Correlation|DateTimeAdd|EncodeColor|GfxDrawText|GfxPolyline|GfxSetPixel|GuiCheckBox|GuiDateTime|GuiGetCheck|GuiGetEvent|GuiGetValue|GuiSetCheck|GuiSetRange|GuiSetValue|HighestBars|InWatchList|LinRegSlope|LowestSince|MxTranspose|ParamToggle|PercentRank|PlotForeign|PopupWindow|RelStrength|ThreadSleep|VoiceSelect|BeginValue|ColorBlend|fgetstatus|GetChartID|GfxEllipse|GfxPolygon|GfxTextOut|GuiGetText|GuiSetFont|GuiSetText|IndustryID|IsFavorite|LowestBars|MxGetBlock|MxIdentity|MxSetBlock|MxSortRows|MxToString|ParamColor|ParamField|ParamStyle|Percentile|PlotShapes|SafeDivide|SetForeign|StrExtract|StrReplace|StrToLower|StrToUpper|TroughBars|VarGetText|VarSetText|VoiceCount|AddColumn|AdvIssues|AdvVolume|ApplyStop|BarsSince|DayOfWeek|DayOfYear|DecIssues|DecVolume|ExRemSpan|FindIndex|GetFnData|GetObject|GetOption|GetRTData|GfxCircle|GfxLineTo|GfxMoveTo|GuiButton|GuiEnable|GuiSlider|GuiToggle|LastValue|LineArray|LinearReg|MapCreate|mtRandomA|MxGetSize|MxInverse|NullCount|ParamDate|ParamList|ParamTime|PlaySound|ProdSince|SendEmail|SetOption|StrFormat|UncIssues|UncVolume|ValueWhen|BarIndex|BBandBot|BBandTop|ColorHSB|ColorRGB|DateTime|EndValue|FullName|GfxChord|GuiRadio|Interval|IsFinite|Kurtosis|MarketID|MicroSec|MilliSec|mtRandom|NormDist|NumToStr|Optimize|ParamStr|PeakBars|PlotGrid|PlotOHLC|PlotText|SectorID|Skewness|StrCount|StrMatch|StrRight|StrToNum|SumSince|Ultimate|WriteVal|_TRACEF|AccDist|AlertIf|Chaikin|CumProd|DateNum|fdelete|fgetcwd|Foreign|GapDown|GroupID|GuiEdit|HHVBars|Highest|IsEmpty|IsIndex|LLVBars|MxSolve|NoteGet|NoteSet|Outside|Reverse|StrFind|StrLeft|StrSort|StrTrim|TimeNum|Version|Wilders|WriteIf|_TRACE|AddRow|ADLine|Equity|fclose|fmkdir|frmdir|GfxArc|GfxPie|GicsID|InGICS|Inside|inverf|IsNull|IsTrue|Lookup|Lowest|Matrix|Median|Minute|MxCopy|MxSort|printf|Random|Second|Signal|Status|StdErr|StochD|StochK|StrLen|StrMid|Trough|VarGet|VarSet|_exit|atan2|Cross|Error|ExRem|fgets|floor|fopen|fputs|GapUp|IcbID|InICB|IsNan|log10|Month|MxDet|MxSum|Param|Prefs|Remap|Round|RWIHi|RWILo|StDev|Study|acos|AMA2|asin|atan|ceil|cosh|Date|DEMA|fdir|feof|Flip|frac|Hold|Hour|MACD|Name|OscP|OscV|Peak|Plot|Prec|Prod|sign|sinh|Sort|sqrt|tanh|TEMA|Trin|TRIX|Year|_DT|abs|ADX|AMA|Asc|ATR|CCI|Chr|cos|Cum|Day|EMA|erf|EXP|FFT|FIR|HHV|HMA|IIf|IIR|Int|LLV|log|Max|MDI|MFI|Min|Now|NVI|OBV|PDI|PVI|Ref|RMI|ROC|RSI|RWI|SAR|Say|sin|Sum|tan|TSF|WMA|ZIG|_N|MA|Nz)\\b"
+        }
+      ]
+    },
+    "reserved-variables": {
+      "patterns": [
+        {
+          "name": "variable.language.afl",
+          "match": "\\b(?i:margindeposit|positionscore|positionsize|roundlotsize|graphxspace|graphzorder|coverprice|numcolumns|pointvalue|shortprice|sellprice|BarCount|buyprice|ticksize|Average|exclude|OpenInt|tooltip|filter|Volume|Close|cover|short|title|Aux1|Aux2|High|Open|sell|Avg|buy|Low|OI|C|H|L|O|V)\\b"
+        }
+      ]
+    },
+    "builtin-constants": {
+      "patterns": [
+        {
+          "name": "constant.language.afl",
+          "match": "\\b(?i:shapeHollowSmallDownTriangle|shapeHollowSmallUpTriangle|actionExEditVerifyFormula|actionExOptimizePortfolio|actionExOptimizeBacktest|atcFlagEnableInIndicator|atcFlagEnableInPortfolio|backtestRegularRaw2Multi|atcFlagEnableInBacktest|backtestRegularRawMulti|chartDisableYAxisCursor|shapeHollowDownTriangle|atcFlagEnableInExplore|shapeHollowSmallCircle|shapeHollowSmallSquare|shapeSmallDownTriangle|actionExOptimizeSetup|atcFlagCompositeGroup|shapeHollowUpTriangle|actionExAAParameters|actionExAAShowArrows|chartDisableTooltips|chartHideQuoteMarker|shapeHollowDownArrow|shapeSmallUpTriangle|spsPercentOfPosition|atcFlagDeleteValues|backtestRegularRaw2|colorDarkOliveGreen|stylePointAndFigure|atcFlagResetValues|backtestRegularRaw|backtestRotational|colorPaleTurquoise|shapeHollowUpArrow|shapePositionAbove|spsPercentOfEquity|styleLeftAxisScale|actionExInterpret|categoryWatchList|formatDateTimeISO|shapeDownTriangle|shapeHollowCircle|shapeHollowSquare|SYSTEM_FIXED_FONT|actionCommentary|atcFlagNormalize|atcFlagTimeStamp|categoryFavorite|categoryIndustry|chartGridDiv1000|chartGridMargins|chartGridPercent|chartLogarithmic|colorBrightGreen|colorLightOrange|colorLightYellow|DT_PATH_ELLIPSIS|notifyEditChange|notifyMouseEnter|notifyMouseLeave|shapeSmallCircle|shapeSmallSquare|stopTypeTrailing|actionExTooltip|actionIndicator|actionPortfolio|ANSI_FIXED_FONT|atcFlagDefaults|backtestRegular|chartGridDiv100|chartGridMiddle|chartShowArrows|colorDarkYellow|DT_END_ELLIPSIS|notifyHitReturn|notifyKillFocus|notifySelChange|shapeHollowStar|shapeUpTriangle|stopModeDisable|stopModePercent|styleClipMinMax|actionBacktest|actionExAAInit|categoryMarket|categorySector|chartShowDates|chartWrapTitle|colorDarkGreen|colorLightBlue|colorLightGrey|colorPaleGreen|colorTurquoise|compressVolume|formatDateTime|notifySetFocus|shapeDownArrow|stopTypeProfit|styleHistogram|styleNoRescale|styleStaircase|styleSwingDots|actionExplore|ANSI_VAR_FONT|categoryGroup|categoryIndex|colorBlueGrey|colorCustom10|colorCustom11|colorCustom12|colorCustom13|colorCustom14|colorCustom15|colorCustom16|colorDarkBlue|colorDarkGrey|colorDarkTeal|colorLavender|colorPaleBlue|colorSeaGreen|DT_EXPANDTABS|DT_SINGLELINE|HS_HORIZONTAL|maskHistogram|notifyClicked|notifyKeyDown|scoreNoRotate|stopModePoint|stopTypeTrail|styleGradient|styleOwnScale|TA_NOUPDATECP|categoryGICS|chartGrid100|colorCustom0|colorCustom1|colorCustom2|colorCustom3|colorCustom4|colorCustom5|colorCustom6|colorCustom7|colorCustom8|colorCustom9|colorDarkRed|colorDefault|colorSkyblue|compressHigh|compressLast|compressOpen|DT_WORDBREAK|HOLLOW_BRUSH|HS_BDIAGONAL|HS_DIAGCROSS|HS_FDIAGONAL|scoreExitAll|shapeUpArrow|stopModeBars|stopTypeLoss|stopTypeNBar|styleNoLabel|styleNoTitle|BLACK_BRUSH|categoryAll|categoryICB|chartGrid10|chartGrid20|chartGrid30|chartGrid50|chartGrid70|chartGrid80|chartGrid90|colorGrey40|colorGrey50|colorIndigo|colorOrange|colorViolet|colorYellow|compressLow|DT_NOPREFIX|expandFirst|expandPoint|guiExisting|HS_VERTICAL|inQuarterly|maskDefault|shapeCircle|shapeDigit0|shapeDigit1|shapeDigit2|shapeDigit3|shapeDigit4|shapeDigit5|shapeDigit6|shapeDigit7|shapeDigit8|shapeDigit9|shapeSquare|sigScaleOut|spsNoChange|styleCandle|styleDashed|styleHidden|styleNoDraw|styleNoLine|TA_BASELINE|TA_UPDATECP|WHITE_BRUSH|actionScan|chartGrid0|chartGrid1|colorBlack|colorBrown|colorGreen|colorIndex|colorWhite|DT_VCENTER|expandLast|formatChar|GRAY_BRUSH|in15Minute|sigScaleIn|styleCloud|styleThick|BLACK_PEN|cmDefault|colorAqua|colorBlue|colorGold|colorLime|colorPink|colorPlum|colorRose|colorTeal|DT_BOTTOM|DT_CENTER|DT_NOCLIP|in1Minute|in1Second|in5Minute|inMonthly|maskPrice|shapeNone|shapeStar|spsShares|styleArea|styleDots|styleLine|TA_BOTTOM|TA_CENTER|WHITE_PEN|cmAlways|colorRed|colorTan|DT_RIGHT|HS_CROSS|inHourly|inWeekly|inYearly|NULL_PEN|PS_SOLID|spsValue|styleBar|styleLog|TA_RIGHT|chartID|cmNever|DT_LEFT|inDaily|maskAll|PS_DASH|TA_LEFT|DT_TOP|guiNew|PS_DOT|sbrAll|TA_TOP|EMPTY|False|Null|True)\\b"
+        }
+      ]
+    },
+    "operators-and-punctuation": {
+      "patterns": [
+        {
+          "name": "keyword.operator.symbol.afl",
+          "match": "(?:==|!=|<=|>=|&&|\\|\\||\\+\\+|--|\\+=|-=|\\*=|/=|%=|&=|\\|=|\\^=|[+\\-*/%^<>=!&|?:])"
+        },
+        {
+          "name": "punctuation.section.braces.afl",
+          "match": "[{}]"
+        },
+        {
+          "name": "punctuation.section.parens.afl",
+          "match": "[()]"
+        },
+        {
+          "name": "punctuation.section.brackets.afl",
+          "match": "[\\[\\]]"
+        },
+        {
+          "name": "punctuation.separator.afl",
+          "match": "[,;.]"
+        }
+      ]
+    }
+  }
+}

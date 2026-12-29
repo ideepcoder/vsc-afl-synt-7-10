@@ -1,0 +1,57 @@
+{
+  "name": "vsc-afl-synt-7-10",
+  "displayName": "VSC-AFL-SYNT-7.10",
+  "description": "Lightweight, JSON-only syntax highlighting and AmiBroker-style dark theme for AmiBroker Formula Language (AFL) AB v7.10.",
+  "version": "7.10.0",
+  "publisher": "ideepcoder",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Themes"
+  ],
+  "keywords": [
+    "afl",
+    "amibroker",
+    "syntax",
+    "highlighting",
+    "7.10"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "afl",
+        "aliases": [
+          "AFL",
+          "AmiBroker Formula Language",
+          "afl"
+        ],
+        "extensions": [
+          ".afl",
+          ".afl.txt"
+        ],
+        "filenamePatterns": [
+          "*.afl",
+          "*.afl.txt"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "afl",
+        "scopeName": "source.afl",
+        "path": "./syntaxes/afl.tmLanguage.json"
+      }
+    ],
+    "themes": [
+      {
+        "label": "AmiBroker Dark (AFL 7.10)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/amibroker-dark-color-theme.json"
+      }
+    ]
+  }
+}
