@@ -1,0 +1,792 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<NotepadPlus>
+    <AutoComplete language="AFL 7.10">
+        <Environment ignoreCase="yes" startFunc="(" stopFunc=")" paramSeparator="," terminal=";" additionalWordChar="_" />
+        <KeyWord name="_DEFAULT_NAME" func="yes" />
+        <KeyWord name="_DT" func="yes" />
+        <KeyWord name="_exit" func="yes" />
+        <KeyWord name="_N" func="yes" />
+        <KeyWord name="_PARAM_VALUES" func="yes" />
+        <KeyWord name="_SECTION_BEGIN" func="yes" />
+        <KeyWord name="_SECTION_END" func="yes" />
+        <KeyWord name="_SECTION_NAME" func="yes" />
+        <KeyWord name="_TRACE" func="yes" />
+        <KeyWord name="_TRACEF" func="yes" />
+        <KeyWord name="abs" func="yes" />
+        <KeyWord name="AccDist" func="yes" />
+        <KeyWord name="acos" func="yes" />
+        <KeyWord name="actionBacktest" />
+        <KeyWord name="actionCommentary" />
+        <KeyWord name="actionExAAInit" />
+        <KeyWord name="actionExAAParameters" />
+        <KeyWord name="actionExAAShowArrows" />
+        <KeyWord name="actionExEditVerifyFormula" />
+        <KeyWord name="actionExInterpret" />
+        <KeyWord name="actionExOptimizeBacktest" />
+        <KeyWord name="actionExOptimizePortfolio" />
+        <KeyWord name="actionExOptimizeSetup" />
+        <KeyWord name="actionExplore" />
+        <KeyWord name="actionExTooltip" />
+        <KeyWord name="actionIndicator" />
+        <KeyWord name="actionPortfolio" />
+        <KeyWord name="actionScan" />
+        <KeyWord name="AddColumn" func="yes" />
+        <KeyWord name="AddMultiTextColumn" func="yes" />
+        <KeyWord name="AddRankColumn" func="yes" />
+        <KeyWord name="AddRow" func="yes" />
+        <KeyWord name="AddSummaryRows" func="yes" />
+        <KeyWord name="AddTextColumn" func="yes" />
+        <KeyWord name="AddToComposite" func="yes" />
+        <KeyWord name="ADLine" func="yes" />
+        <KeyWord name="AdvIssues" func="yes" />
+        <KeyWord name="AdvVolume" func="yes" />
+        <KeyWord name="ADX" func="yes" />
+        <KeyWord name="AlertIf" func="yes" />
+        <KeyWord name="AlmostEqual" func="yes" />
+        <KeyWord name="AMA" func="yes" />
+        <KeyWord name="AMA2" func="yes" />
+        <KeyWord name="and" />
+        <KeyWord name="ANSI_FIXED_FONT" />
+        <KeyWord name="ANSI_VAR_FONT" />
+        <KeyWord name="ApplyStop" func="yes" />
+        <KeyWord name="Asc" func="yes" />
+        <KeyWord name="asin" func="yes" />
+        <KeyWord name="atan" func="yes" />
+        <KeyWord name="atan2" func="yes" />
+        <KeyWord name="atcFlagCompositeGroup" />
+        <KeyWord name="atcFlagDefaults" />
+        <KeyWord name="atcFlagDeleteValues" />
+        <KeyWord name="atcFlagEnableInBacktest" />
+        <KeyWord name="atcFlagEnableInExplore" />
+        <KeyWord name="atcFlagEnableInIndicator" />
+        <KeyWord name="atcFlagEnableInPortfolio" />
+        <KeyWord name="atcFlagNormalize" />
+        <KeyWord name="atcFlagResetValues" />
+        <KeyWord name="atcFlagTimeStamp" />
+        <KeyWord name="ATR" func="yes" />
+        <KeyWord name="Aux1" />
+        <KeyWord name="Aux2" />
+        <KeyWord name="Average" />
+        <KeyWord name="Avg" />
+        <KeyWord name="backtestRegular" />
+        <KeyWord name="backtestRegularRaw" />
+        <KeyWord name="backtestRegularRaw2" />
+        <KeyWord name="backtestRegularRaw2Multi" />
+        <KeyWord name="backtestRegularRawMulti" />
+        <KeyWord name="backtestRotational" />
+        <KeyWord name="BarCount" />
+        <KeyWord name="BarIndex" func="yes" />
+        <KeyWord name="BarsSince" func="yes" />
+        <KeyWord name="BarsSinceCompare" func="yes" />
+        <KeyWord name="BBandBot" func="yes" />
+        <KeyWord name="BBandTop" func="yes" />
+        <KeyWord name="BeginValue" func="yes" />
+        <KeyWord name="BLACK_BRUSH" />
+        <KeyWord name="BLACK_PEN" />
+        <KeyWord name="break" />
+        <KeyWord name="buy" />
+        <KeyWord name="buyprice" />
+        <KeyWord name="C" />
+        <KeyWord name="case" />
+        <KeyWord name="CategoryAddSymbol" func="yes" />
+        <KeyWord name="categoryAll" />
+        <KeyWord name="CategoryCreate" func="yes" />
+        <KeyWord name="categoryFavorite" />
+        <KeyWord name="CategoryFind" func="yes" />
+        <KeyWord name="CategoryGetName" func="yes" />
+        <KeyWord name="CategoryGetSymbols" func="yes" />
+        <KeyWord name="categoryGICS" />
+        <KeyWord name="categoryGroup" />
+        <KeyWord name="categoryICB" />
+        <KeyWord name="categoryIndex" />
+        <KeyWord name="categoryIndustry" />
+        <KeyWord name="categoryMarket" />
+        <KeyWord name="CategoryRemoveSymbol" func="yes" />
+        <KeyWord name="categorySector" />
+        <KeyWord name="CategorySetName" func="yes" />
+        <KeyWord name="categoryWatchList" />
+        <KeyWord name="CCI" func="yes" />
+        <KeyWord name="ceil" func="yes" />
+        <KeyWord name="Chaikin" func="yes" />
+        <KeyWord name="chartDisableTooltips" />
+        <KeyWord name="chartDisableYAxisCursor" />
+        <KeyWord name="chartGrid0" />
+        <KeyWord name="chartGrid1" />
+        <KeyWord name="chartGrid10" />
+        <KeyWord name="chartGrid100" />
+        <KeyWord name="chartGrid20" />
+        <KeyWord name="chartGrid30" />
+        <KeyWord name="chartGrid50" />
+        <KeyWord name="chartGrid70" />
+        <KeyWord name="chartGrid80" />
+        <KeyWord name="chartGrid90" />
+        <KeyWord name="chartGridDiv100" />
+        <KeyWord name="chartGridDiv1000" />
+        <KeyWord name="chartGridMargins" />
+        <KeyWord name="chartGridMiddle" />
+        <KeyWord name="chartGridPercent" />
+        <KeyWord name="chartHideQuoteMarker" />
+        <KeyWord name="chartID" />
+        <KeyWord name="chartLogarithmic" />
+        <KeyWord name="chartShowArrows" />
+        <KeyWord name="chartShowDates" />
+        <KeyWord name="chartWrapTitle" />
+        <KeyWord name="Chr" func="yes" />
+        <KeyWord name="ClipboardGet" func="yes" />
+        <KeyWord name="ClipboardSet" func="yes" />
+        <KeyWord name="Close" />
+        <KeyWord name="cmAlways" />
+        <KeyWord name="cmDefault" />
+        <KeyWord name="cmNever" />
+        <KeyWord name="colorAqua" />
+        <KeyWord name="colorBlack" />
+        <KeyWord name="ColorBlend" func="yes" />
+        <KeyWord name="colorBlue" />
+        <KeyWord name="colorBlueGrey" />
+        <KeyWord name="colorBrightGreen" />
+        <KeyWord name="colorBrown" />
+        <KeyWord name="colorCustom0" />
+        <KeyWord name="colorCustom1" />
+        <KeyWord name="colorCustom10" />
+        <KeyWord name="colorCustom11" />
+        <KeyWord name="colorCustom12" />
+        <KeyWord name="colorCustom13" />
+        <KeyWord name="colorCustom14" />
+        <KeyWord name="colorCustom15" />
+        <KeyWord name="colorCustom16" />
+        <KeyWord name="colorCustom2" />
+        <KeyWord name="colorCustom3" />
+        <KeyWord name="colorCustom4" />
+        <KeyWord name="colorCustom5" />
+        <KeyWord name="colorCustom6" />
+        <KeyWord name="colorCustom7" />
+        <KeyWord name="colorCustom8" />
+        <KeyWord name="colorCustom9" />
+        <KeyWord name="colorDarkBlue" />
+        <KeyWord name="colorDarkGreen" />
+        <KeyWord name="colorDarkGrey" />
+        <KeyWord name="colorDarkOliveGreen" />
+        <KeyWord name="colorDarkRed" />
+        <KeyWord name="colorDarkTeal" />
+        <KeyWord name="colorDarkYellow" />
+        <KeyWord name="colorDefault" />
+        <KeyWord name="colorGold" />
+        <KeyWord name="colorGreen" />
+        <KeyWord name="colorGrey40" />
+        <KeyWord name="colorGrey50" />
+        <KeyWord name="ColorHSB" func="yes" />
+        <KeyWord name="colorIndex" />
+        <KeyWord name="colorIndigo" />
+        <KeyWord name="colorLavender" />
+        <KeyWord name="colorLightBlue" />
+        <KeyWord name="colorLightGrey" />
+        <KeyWord name="colorLightOrange" />
+        <KeyWord name="colorLightYellow" />
+        <KeyWord name="colorLime" />
+        <KeyWord name="colorOrange" />
+        <KeyWord name="colorPaleBlue" />
+        <KeyWord name="colorPaleGreen" />
+        <KeyWord name="colorPaleTurquoise" />
+        <KeyWord name="colorPink" />
+        <KeyWord name="colorPlum" />
+        <KeyWord name="colorRed" />
+        <KeyWord name="ColorRGB" func="yes" />
+        <KeyWord name="colorRose" />
+        <KeyWord name="colorSeaGreen" />
+        <KeyWord name="colorSkyblue" />
+        <KeyWord name="colorTan" />
+        <KeyWord name="colorTeal" />
+        <KeyWord name="colorTurquoise" />
+        <KeyWord name="colorViolet" />
+        <KeyWord name="colorWhite" />
+        <KeyWord name="colorYellow" />
+        <KeyWord name="compressHigh" />
+        <KeyWord name="compressLast" />
+        <KeyWord name="compressLow" />
+        <KeyWord name="compressOpen" />
+        <KeyWord name="compressVolume" />
+        <KeyWord name="continue" />
+        <KeyWord name="Correlation" func="yes" />
+        <KeyWord name="cos" func="yes" />
+        <KeyWord name="cosh" func="yes" />
+        <KeyWord name="cover" />
+        <KeyWord name="coverprice" />
+        <KeyWord name="CreateObject" func="yes" />
+        <KeyWord name="CreateStaticObject" func="yes" />
+        <KeyWord name="Cross" func="yes" />
+        <KeyWord name="Cum" func="yes" />
+        <KeyWord name="CumProd" func="yes" />
+        <KeyWord name="Date" func="yes" />
+        <KeyWord name="DateNum" func="yes" />
+        <KeyWord name="DateTime" func="yes" />
+        <KeyWord name="DateTimeAdd" func="yes" />
+        <KeyWord name="DateTimeConvert" func="yes" />
+        <KeyWord name="DateTimeDiff" func="yes" />
+        <KeyWord name="DateTimeFormat" func="yes" />
+        <KeyWord name="DateTimeToStr" func="yes" />
+        <KeyWord name="Day" func="yes" />
+        <KeyWord name="DayOfWeek" func="yes" />
+        <KeyWord name="DayOfYear" func="yes" />
+        <KeyWord name="DaysSince1900" func="yes" />
+        <KeyWord name="DecIssues" func="yes" />
+        <KeyWord name="DecVolume" func="yes" />
+        <KeyWord name="default" />
+        <KeyWord name="DEMA" func="yes" />
+        <KeyWord name="do" />
+        <KeyWord name="DT_BOTTOM" />
+        <KeyWord name="DT_CENTER" />
+        <KeyWord name="DT_END_ELLIPSIS" />
+        <KeyWord name="DT_EXPANDTABS" />
+        <KeyWord name="DT_LEFT" />
+        <KeyWord name="DT_NOCLIP" />
+        <KeyWord name="DT_NOPREFIX" />
+        <KeyWord name="DT_PATH_ELLIPSIS" />
+        <KeyWord name="DT_RIGHT" />
+        <KeyWord name="DT_SINGLELINE" />
+        <KeyWord name="DT_TOP" />
+        <KeyWord name="DT_VCENTER" />
+        <KeyWord name="DT_WORDBREAK" />
+        <KeyWord name="else" />
+        <KeyWord name="EMA" func="yes" />
+        <KeyWord name="EMPTY" />
+        <KeyWord name="EnableRotationalTrading" func="yes" />
+        <KeyWord name="EnableScript" func="yes" />
+        <KeyWord name="EnableTextOutput" func="yes" />
+        <KeyWord name="EncodeColor" func="yes" />
+        <KeyWord name="EndValue" func="yes" />
+        <KeyWord name="Equity" func="yes" />
+        <KeyWord name="erf" func="yes" />
+        <KeyWord name="Error" func="yes" />
+        <KeyWord name="exclude" />
+        <KeyWord name="EXP" func="yes" />
+        <KeyWord name="expandFirst" />
+        <KeyWord name="expandLast" />
+        <KeyWord name="expandPoint" />
+        <KeyWord name="ExRem" func="yes" />
+        <KeyWord name="ExRemSpan" func="yes" />
+        <KeyWord name="False" />
+        <KeyWord name="fclose" func="yes" />
+        <KeyWord name="fdelete" func="yes" />
+        <KeyWord name="fdir" func="yes" />
+        <KeyWord name="feof" func="yes" />
+        <KeyWord name="FFT" func="yes" />
+        <KeyWord name="fgetcwd" func="yes" />
+        <KeyWord name="fgets" func="yes" />
+        <KeyWord name="fgetstatus" func="yes" />
+        <KeyWord name="filter" />
+        <KeyWord name="FindIndex" func="yes" />
+        <KeyWord name="FIR" func="yes" />
+        <KeyWord name="FirstVisibleValue" func="yes" />
+        <KeyWord name="Flip" func="yes" />
+        <KeyWord name="floor" func="yes" />
+        <KeyWord name="fmkdir" func="yes" />
+        <KeyWord name="fopen" func="yes" />
+        <KeyWord name="for" />
+        <KeyWord name="Foreign" func="yes" />
+        <KeyWord name="formatChar" />
+        <KeyWord name="formatDateTime" />
+        <KeyWord name="formatDateTimeISO" />
+        <KeyWord name="fputs" func="yes" />
+        <KeyWord name="frac" func="yes" />
+        <KeyWord name="frmdir" func="yes" />
+        <KeyWord name="FullName" func="yes" />
+        <KeyWord name="function" />
+        <KeyWord name="GapDown" func="yes" />
+        <KeyWord name="GapUp" func="yes" />
+        <KeyWord name="GetAsyncKeyState" func="yes" />
+        <KeyWord name="GetBacktesterObject" func="yes" />
+        <KeyWord name="GetBaseIndex" func="yes" />
+        <KeyWord name="GetCategorySymbols" func="yes" />
+        <KeyWord name="GetChartBkColor" func="yes" />
+        <KeyWord name="GetChartID" func="yes" />
+        <KeyWord name="GetCursorMouseButtons" func="yes" />
+        <KeyWord name="GetCursorXPosition" func="yes" />
+        <KeyWord name="GetCursorYPosition" func="yes" />
+        <KeyWord name="GetDatabaseName" func="yes" />
+        <KeyWord name="GetExtraData" func="yes" />
+        <KeyWord name="GetExtraDataForeign" func="yes" />
+        <KeyWord name="GetFnData" func="yes" />
+        <KeyWord name="GetFnDataForeign" func="yes" />
+        <KeyWord name="GetFormulaPath" func="yes" />
+        <KeyWord name="GetLastOSError" func="yes" />
+        <KeyWord name="GetObject" func="yes" />
+        <KeyWord name="GetOption" func="yes" />
+        <KeyWord name="GetPerformanceCounter" func="yes" />
+        <KeyWord name="GetPlaybackDateTime" func="yes" />
+        <KeyWord name="GetPriceStyle" func="yes" />
+        <KeyWord name="GetRTData" func="yes" />
+        <KeyWord name="GetRTDataForeign" func="yes" />
+        <KeyWord name="GetScriptObject" func="yes" />
+        <KeyWord name="GetTradingInterface" func="yes" />
+        <KeyWord name="GfxArc" func="yes" />
+        <KeyWord name="GfxChord" func="yes" />
+        <KeyWord name="GfxCircle" func="yes" />
+        <KeyWord name="GfxDrawImage" func="yes" />
+        <KeyWord name="GfxDrawText" func="yes" />
+        <KeyWord name="GfxEllipse" func="yes" />
+        <KeyWord name="GfxFillSolidRect" func="yes" />
+        <KeyWord name="GfxGetTextWidth" func="yes" />
+        <KeyWord name="GfxGradientRect" func="yes" />
+        <KeyWord name="GfxLineTo" func="yes" />
+        <KeyWord name="GfxMoveTo" func="yes" />
+        <KeyWord name="GfxPie" func="yes" />
+        <KeyWord name="GfxPolygon" func="yes" />
+        <KeyWord name="GfxPolyline" func="yes" />
+        <KeyWord name="GfxRectangle" func="yes" />
+        <KeyWord name="GfxRoundRect" func="yes" />
+        <KeyWord name="GfxSelectFont" func="yes" />
+        <KeyWord name="GfxSelectHatchBrush" func="yes" />
+        <KeyWord name="GfxSelectPen" func="yes" />
+        <KeyWord name="GfxSelectSolidBrush" func="yes" />
+        <KeyWord name="GfxSelectStockObject" func="yes" />
+        <KeyWord name="GfxSetBkColor" func="yes" />
+        <KeyWord name="GfxSetBkMode" func="yes" />
+        <KeyWord name="GfxSetCoordsMode" func="yes" />
+        <KeyWord name="GfxSetOverlayMode" func="yes" />
+        <KeyWord name="GfxSetPixel" func="yes" />
+        <KeyWord name="GfxSetTextAlign" func="yes" />
+        <KeyWord name="GfxSetTextColor" func="yes" />
+        <KeyWord name="GfxSetZOrder" func="yes" />
+        <KeyWord name="GfxTextOut" func="yes" />
+        <KeyWord name="GicsID" func="yes" />
+        <KeyWord name="global" />
+        <KeyWord name="graphxspace" />
+        <KeyWord name="graphzorder" />
+        <KeyWord name="GRAY_BRUSH" />
+        <KeyWord name="GroupID" func="yes" />
+        <KeyWord name="GuiButton" func="yes" />
+        <KeyWord name="GuiCheckBox" func="yes" />
+        <KeyWord name="GuiDateTime" func="yes" />
+        <KeyWord name="GuiEdit" func="yes" />
+        <KeyWord name="GuiEnable" func="yes" />
+        <KeyWord name="guiExisting" />
+        <KeyWord name="GuiGetCheck" func="yes" />
+        <KeyWord name="GuiGetEvent" func="yes" />
+        <KeyWord name="GuiGetText" func="yes" />
+        <KeyWord name="GuiGetValue" func="yes" />
+        <KeyWord name="guiNew" />
+        <KeyWord name="GuiRadio" func="yes" />
+        <KeyWord name="GuiSendKeyEvents" func="yes" />
+        <KeyWord name="GuiSetCheck" func="yes" />
+        <KeyWord name="GuiSetColors" func="yes" />
+        <KeyWord name="GuiSetFont" func="yes" />
+        <KeyWord name="GuiSetRange" func="yes" />
+        <KeyWord name="GuiSetText" func="yes" />
+        <KeyWord name="GuiSetValue" func="yes" />
+        <KeyWord name="GuiSetVisible" func="yes" />
+        <KeyWord name="GuiSlider" func="yes" />
+        <KeyWord name="GuiToggle" func="yes" />
+        <KeyWord name="H" />
+        <KeyWord name="HHV" func="yes" />
+        <KeyWord name="HHVBars" func="yes" />
+        <KeyWord name="High" />
+        <KeyWord name="Highest" func="yes" />
+        <KeyWord name="HighestBars" func="yes" />
+        <KeyWord name="HighestSince" func="yes" />
+        <KeyWord name="HighestSinceBars" func="yes" />
+        <KeyWord name="HighestVisibleValue" func="yes" />
+        <KeyWord name="HMA" func="yes" />
+        <KeyWord name="Hold" func="yes" />
+        <KeyWord name="HOLLOW_BRUSH" />
+        <KeyWord name="Hour" func="yes" />
+        <KeyWord name="HS_BDIAGONAL" />
+        <KeyWord name="HS_CROSS" />
+        <KeyWord name="HS_DIAGCROSS" />
+        <KeyWord name="HS_FDIAGONAL" />
+        <KeyWord name="HS_HORIZONTAL" />
+        <KeyWord name="HS_VERTICAL" />
+        <KeyWord name="IcbID" func="yes" />
+        <KeyWord name="if" />
+        <KeyWord name="IIf" func="yes" />
+        <KeyWord name="IIR" func="yes" />
+        <KeyWord name="in15Minute" />
+        <KeyWord name="in1Minute" />
+        <KeyWord name="in1Second" />
+        <KeyWord name="in5Minute" />
+        <KeyWord name="inDaily" />
+        <KeyWord name="IndustryID" func="yes" />
+        <KeyWord name="InGICS" func="yes" />
+        <KeyWord name="inHourly" />
+        <KeyWord name="InICB" func="yes" />
+        <KeyWord name="inMonthly" />
+        <KeyWord name="inQuarterly" />
+        <KeyWord name="Inside" func="yes" />
+        <KeyWord name="Int" func="yes" />
+        <KeyWord name="InternetClose" func="yes" />
+        <KeyWord name="InternetGetStatusCode" func="yes" />
+        <KeyWord name="InternetOpenURL" func="yes" />
+        <KeyWord name="InternetPostRequest" func="yes" />
+        <KeyWord name="InternetReadString" func="yes" />
+        <KeyWord name="InternetSetAgent" func="yes" />
+        <KeyWord name="InternetSetHeaders" func="yes" />
+        <KeyWord name="InternetSetOption" func="yes" />
+        <KeyWord name="Interval" func="yes" />
+        <KeyWord name="inverf" func="yes" />
+        <KeyWord name="InWatchList" func="yes" />
+        <KeyWord name="InWatchListName" func="yes" />
+        <KeyWord name="inWeekly" />
+        <KeyWord name="inYearly" />
+        <KeyWord name="IsContinuous" func="yes" />
+        <KeyWord name="IsEmpty" func="yes" />
+        <KeyWord name="IsFavorite" func="yes" />
+        <KeyWord name="IsFinite" func="yes" />
+        <KeyWord name="IsIndex" func="yes" />
+        <KeyWord name="IsNan" func="yes" />
+        <KeyWord name="IsNull" func="yes" />
+        <KeyWord name="IsTrue" func="yes" />
+        <KeyWord name="Kurtosis" func="yes" />
+        <KeyWord name="L" />
+        <KeyWord name="LastValue" func="yes" />
+        <KeyWord name="LastVisibleValue" func="yes" />
+        <KeyWord name="LineArray" func="yes" />
+        <KeyWord name="LinearReg" func="yes" />
+        <KeyWord name="LinRegIntercept" func="yes" />
+        <KeyWord name="LinRegSlope" func="yes" />
+        <KeyWord name="LLV" func="yes" />
+        <KeyWord name="LLVBars" func="yes" />
+        <KeyWord name="local" />
+        <KeyWord name="log" func="yes" />
+        <KeyWord name="log10" func="yes" />
+        <KeyWord name="Lookup" func="yes" />
+        <KeyWord name="Low" />
+        <KeyWord name="Lowest" func="yes" />
+        <KeyWord name="LowestBars" func="yes" />
+        <KeyWord name="LowestSince" func="yes" />
+        <KeyWord name="LowestSinceBars" func="yes" />
+        <KeyWord name="LowestVisibleValue" func="yes" />
+        <KeyWord name="MA" func="yes" />
+        <KeyWord name="MACD" func="yes" />
+        <KeyWord name="MapCreate" func="yes" />
+        <KeyWord name="margindeposit" />
+        <KeyWord name="MarketID" func="yes" />
+        <KeyWord name="maskAll" />
+        <KeyWord name="maskDefault" />
+        <KeyWord name="maskHistogram" />
+        <KeyWord name="maskPrice" />
+        <KeyWord name="Matrix" func="yes" />
+        <KeyWord name="Max" func="yes" />
+        <KeyWord name="MDI" func="yes" />
+        <KeyWord name="Median" func="yes" />
+        <KeyWord name="MFI" func="yes" />
+        <KeyWord name="MicroSec" func="yes" />
+        <KeyWord name="MilliSec" func="yes" />
+        <KeyWord name="Min" func="yes" />
+        <KeyWord name="Minute" func="yes" />
+        <KeyWord name="Month" func="yes" />
+        <KeyWord name="mtRandom" func="yes" />
+        <KeyWord name="mtRandomA" func="yes" />
+        <KeyWord name="MxCopy" func="yes" />
+        <KeyWord name="MxDet" func="yes" />
+        <KeyWord name="MxFromString" func="yes" />
+        <KeyWord name="MxGetBlock" func="yes" />
+        <KeyWord name="MxGetSize" func="yes" />
+        <KeyWord name="MxIdentity" func="yes" />
+        <KeyWord name="MxInverse" func="yes" />
+        <KeyWord name="MxSetBlock" func="yes" />
+        <KeyWord name="MxSolve" func="yes" />
+        <KeyWord name="MxSort" func="yes" />
+        <KeyWord name="MxSortRows" func="yes" />
+        <KeyWord name="MxSum" func="yes" />
+        <KeyWord name="MxToString" func="yes" />
+        <KeyWord name="MxTranspose" func="yes" />
+        <KeyWord name="Name" func="yes" />
+        <KeyWord name="NormDist" func="yes" />
+        <KeyWord name="not" />
+        <KeyWord name="NoteGet" func="yes" />
+        <KeyWord name="NoteSet" func="yes" />
+        <KeyWord name="notifyClicked" />
+        <KeyWord name="notifyEditChange" />
+        <KeyWord name="notifyHitReturn" />
+        <KeyWord name="notifyKeyDown" />
+        <KeyWord name="notifyKillFocus" />
+        <KeyWord name="notifyMouseEnter" />
+        <KeyWord name="notifyMouseLeave" />
+        <KeyWord name="notifySelChange" />
+        <KeyWord name="notifySetFocus" />
+        <KeyWord name="Now" func="yes" />
+        <KeyWord name="Null" />
+        <KeyWord name="NULL_PEN" />
+        <KeyWord name="NullCount" func="yes" />
+        <KeyWord name="numcolumns" />
+        <KeyWord name="NumToStr" func="yes" />
+        <KeyWord name="NVI" func="yes" />
+        <KeyWord name="Nz" func="yes" />
+        <KeyWord name="O" />
+        <KeyWord name="OBV" func="yes" />
+        <KeyWord name="OI" />
+        <KeyWord name="Open" />
+        <KeyWord name="OpenInt" />
+        <KeyWord name="Optimize" func="yes" />
+        <KeyWord name="OptimizerSetEngine" func="yes" />
+        <KeyWord name="OptimizerSetOption" func="yes" />
+        <KeyWord name="or" />
+        <KeyWord name="OscP" func="yes" />
+        <KeyWord name="OscV" func="yes" />
+        <KeyWord name="Outside" func="yes" />
+        <KeyWord name="Param" func="yes" />
+        <KeyWord name="ParamColor" func="yes" />
+        <KeyWord name="ParamDate" func="yes" />
+        <KeyWord name="ParamField" func="yes" />
+        <KeyWord name="ParamList" func="yes" />
+        <KeyWord name="ParamStr" func="yes" />
+        <KeyWord name="ParamStyle" func="yes" />
+        <KeyWord name="ParamTime" func="yes" />
+        <KeyWord name="ParamToggle" func="yes" />
+        <KeyWord name="ParamTrigger" func="yes" />
+        <KeyWord name="PDI" func="yes" />
+        <KeyWord name="Peak" func="yes" />
+        <KeyWord name="PeakBars" func="yes" />
+        <KeyWord name="Percentile" func="yes" />
+        <KeyWord name="PercentRank" func="yes" />
+        <KeyWord name="PlaySound" func="yes" />
+        <KeyWord name="Plot" func="yes" />
+        <KeyWord name="PlotForeign" func="yes" />
+        <KeyWord name="PlotGrid" func="yes" />
+        <KeyWord name="PlotOHLC" func="yes" />
+        <KeyWord name="PlotShapes" func="yes" />
+        <KeyWord name="PlotText" func="yes" />
+        <KeyWord name="PlotTextSetFont" func="yes" />
+        <KeyWord name="PlotVAPOverlay" func="yes" />
+        <KeyWord name="PlotVAPOverlayA" func="yes" />
+        <KeyWord name="pointvalue" />
+        <KeyWord name="PopupWindow" func="yes" />
+        <KeyWord name="positionscore" />
+        <KeyWord name="positionsize" />
+        <KeyWord name="Prec" func="yes" />
+        <KeyWord name="Prefs" func="yes" />
+        <KeyWord name="PriceVolDistribution" func="yes" />
+        <KeyWord name="printf" func="yes" />
+        <KeyWord name="procedure" />
+        <KeyWord name="Prod" func="yes" />
+        <KeyWord name="ProdSince" func="yes" />
+        <KeyWord name="PS_DASH" />
+        <KeyWord name="PS_DOT" />
+        <KeyWord name="PS_SOLID" />
+        <KeyWord name="PVI" func="yes" />
+        <KeyWord name="Random" func="yes" />
+        <KeyWord name="Ref" func="yes" />
+        <KeyWord name="RelStrength" func="yes" />
+        <KeyWord name="Remap" func="yes" />
+        <KeyWord name="RequestMouseMoveRefresh" func="yes" />
+        <KeyWord name="RequestTimedRefresh" func="yes" />
+        <KeyWord name="RestorePriceArrays" func="yes" />
+        <KeyWord name="return" />
+        <KeyWord name="Reverse" func="yes" />
+        <KeyWord name="RMI" func="yes" />
+        <KeyWord name="ROC" func="yes" />
+        <KeyWord name="Round" func="yes" />
+        <KeyWord name="roundlotsize" />
+        <KeyWord name="RSI" func="yes" />
+        <KeyWord name="RWI" func="yes" />
+        <KeyWord name="RWIHi" func="yes" />
+        <KeyWord name="RWILo" func="yes" />
+        <KeyWord name="SafeDivide" func="yes" />
+        <KeyWord name="SAR" func="yes" />
+        <KeyWord name="Say" func="yes" />
+        <KeyWord name="sbrAll" />
+        <KeyWord name="scoreExitAll" />
+        <KeyWord name="scoreNoRotate" />
+        <KeyWord name="Second" func="yes" />
+        <KeyWord name="SectorID" func="yes" />
+        <KeyWord name="SelectedValue" func="yes" />
+        <KeyWord name="sell" />
+        <KeyWord name="sellprice" />
+        <KeyWord name="SendEmail" func="yes" />
+        <KeyWord name="SetBacktestMode" func="yes" />
+        <KeyWord name="SetBarFillColor" func="yes" />
+        <KeyWord name="SetBarsRequired" func="yes" />
+        <KeyWord name="SetChartBkColor" func="yes" />
+        <KeyWord name="SetChartBkGradientFill" func="yes" />
+        <KeyWord name="SetChartOptions" func="yes" />
+        <KeyWord name="SetCustomBacktestProc" func="yes" />
+        <KeyWord name="SetForeign" func="yes" />
+        <KeyWord name="SetFormulaName" func="yes" />
+        <KeyWord name="SetGradientFill" func="yes" />
+        <KeyWord name="SetOption" func="yes" />
+        <KeyWord name="SetPositionSize" func="yes" />
+        <KeyWord name="SetSortColumns" func="yes" />
+        <KeyWord name="SetStopPrecedence" func="yes" />
+        <KeyWord name="SetTradeDelays" func="yes" />
+        <KeyWord name="shapeCircle" />
+        <KeyWord name="shapeDigit0" />
+        <KeyWord name="shapeDigit1" />
+        <KeyWord name="shapeDigit2" />
+        <KeyWord name="shapeDigit3" />
+        <KeyWord name="shapeDigit4" />
+        <KeyWord name="shapeDigit5" />
+        <KeyWord name="shapeDigit6" />
+        <KeyWord name="shapeDigit7" />
+        <KeyWord name="shapeDigit8" />
+        <KeyWord name="shapeDigit9" />
+        <KeyWord name="shapeDownArrow" />
+        <KeyWord name="shapeDownTriangle" />
+        <KeyWord name="shapeHollowCircle" />
+        <KeyWord name="shapeHollowDownArrow" />
+        <KeyWord name="shapeHollowDownTriangle" />
+        <KeyWord name="shapeHollowSmallCircle" />
+        <KeyWord name="shapeHollowSmallDownTriangle" />
+        <KeyWord name="shapeHollowSmallSquare" />
+        <KeyWord name="shapeHollowSmallUpTriangle" />
+        <KeyWord name="shapeHollowSquare" />
+        <KeyWord name="shapeHollowStar" />
+        <KeyWord name="shapeHollowUpArrow" />
+        <KeyWord name="shapeHollowUpTriangle" />
+        <KeyWord name="shapeNone" />
+        <KeyWord name="shapePositionAbove" />
+        <KeyWord name="shapeSmallCircle" />
+        <KeyWord name="shapeSmallDownTriangle" />
+        <KeyWord name="shapeSmallSquare" />
+        <KeyWord name="shapeSmallUpTriangle" />
+        <KeyWord name="shapeSquare" />
+        <KeyWord name="shapeStar" />
+        <KeyWord name="shapeUpArrow" />
+        <KeyWord name="shapeUpTriangle" />
+        <KeyWord name="ShellExecute" func="yes" />
+        <KeyWord name="short" />
+        <KeyWord name="shortprice" />
+        <KeyWord name="sign" func="yes" />
+        <KeyWord name="Signal" func="yes" />
+        <KeyWord name="sigScaleIn" />
+        <KeyWord name="sigScaleOut" />
+        <KeyWord name="sin" func="yes" />
+        <KeyWord name="sinh" func="yes" />
+        <KeyWord name="Skewness" func="yes" />
+        <KeyWord name="Sort" func="yes" />
+        <KeyWord name="SparseCompress" func="yes" />
+        <KeyWord name="SparseExpand" func="yes" />
+        <KeyWord name="SparseInterpolate" func="yes" />
+        <KeyWord name="spsNoChange" />
+        <KeyWord name="spsPercentOfEquity" />
+        <KeyWord name="spsPercentOfPosition" />
+        <KeyWord name="spsShares" />
+        <KeyWord name="spsValue" />
+        <KeyWord name="sqrt" func="yes" />
+        <KeyWord name="static" />
+        <KeyWord name="StaticVarAdd" func="yes" />
+        <KeyWord name="StaticVarCompareExchange" func="yes" />
+        <KeyWord name="StaticVarCount" func="yes" />
+        <KeyWord name="StaticVarGenerateRanks" func="yes" />
+        <KeyWord name="StaticVarGet" func="yes" />
+        <KeyWord name="StaticVarGetRankedSymbols" func="yes" />
+        <KeyWord name="StaticVarGetText" func="yes" />
+        <KeyWord name="StaticVarInfo" func="yes" />
+        <KeyWord name="StaticVarRemove" func="yes" />
+        <KeyWord name="StaticVarSet" func="yes" />
+        <KeyWord name="StaticVarSetText" func="yes" />
+        <KeyWord name="Status" func="yes" />
+        <KeyWord name="StdErr" func="yes" />
+        <KeyWord name="StDev" func="yes" />
+        <KeyWord name="StochD" func="yes" />
+        <KeyWord name="StochK" func="yes" />
+        <KeyWord name="stopModeBars" />
+        <KeyWord name="stopModeDisable" />
+        <KeyWord name="stopModePercent" />
+        <KeyWord name="stopModePoint" />
+        <KeyWord name="stopTypeLoss" />
+        <KeyWord name="stopTypeNBar" />
+        <KeyWord name="stopTypeProfit" />
+        <KeyWord name="stopTypeTrail" />
+        <KeyWord name="stopTypeTrailing" />
+        <KeyWord name="StrCount" func="yes" />
+        <KeyWord name="StrExtract" func="yes" />
+        <KeyWord name="StrFind" func="yes" />
+        <KeyWord name="StrFormat" func="yes" />
+        <KeyWord name="StrLeft" func="yes" />
+        <KeyWord name="StrLen" func="yes" />
+        <KeyWord name="StrMatch" func="yes" />
+        <KeyWord name="StrMid" func="yes" />
+        <KeyWord name="StrReplace" func="yes" />
+        <KeyWord name="StrRight" func="yes" />
+        <KeyWord name="StrSort" func="yes" />
+        <KeyWord name="StrToDateTime" func="yes" />
+        <KeyWord name="StrToLower" func="yes" />
+        <KeyWord name="StrToNum" func="yes" />
+        <KeyWord name="StrToUpper" func="yes" />
+        <KeyWord name="StrTrim" func="yes" />
+        <KeyWord name="Study" func="yes" />
+        <KeyWord name="styleArea" />
+        <KeyWord name="styleBar" />
+        <KeyWord name="styleCandle" />
+        <KeyWord name="styleClipMinMax" />
+        <KeyWord name="styleCloud" />
+        <KeyWord name="styleDashed" />
+        <KeyWord name="styleDots" />
+        <KeyWord name="styleGradient" />
+        <KeyWord name="styleHidden" />
+        <KeyWord name="styleHistogram" />
+        <KeyWord name="styleLeftAxisScale" />
+        <KeyWord name="styleLine" />
+        <KeyWord name="styleLog" />
+        <KeyWord name="styleNoDraw" />
+        <KeyWord name="styleNoLabel" />
+        <KeyWord name="styleNoLine" />
+        <KeyWord name="styleNoRescale" />
+        <KeyWord name="styleNoTitle" />
+        <KeyWord name="styleOwnScale" />
+        <KeyWord name="stylePointAndFigure" />
+        <KeyWord name="styleStaircase" />
+        <KeyWord name="styleSwingDots" />
+        <KeyWord name="styleThick" />
+        <KeyWord name="Sum" func="yes" />
+        <KeyWord name="SumSince" func="yes" />
+        <KeyWord name="switch" />
+        <KeyWord name="SYSTEM_FIXED_FONT" />
+        <KeyWord name="TA_BASELINE" />
+        <KeyWord name="TA_BOTTOM" />
+        <KeyWord name="TA_CENTER" />
+        <KeyWord name="TA_LEFT" />
+        <KeyWord name="TA_NOUPDATECP" />
+        <KeyWord name="TA_RIGHT" />
+        <KeyWord name="TA_TOP" />
+        <KeyWord name="TA_UPDATECP" />
+        <KeyWord name="tan" func="yes" />
+        <KeyWord name="tanh" func="yes" />
+        <KeyWord name="TEMA" func="yes" />
+        <KeyWord name="ThreadSleep" func="yes" />
+        <KeyWord name="ticksize" />
+        <KeyWord name="TimeFrameCompress" func="yes" />
+        <KeyWord name="TimeFrameExpand" func="yes" />
+        <KeyWord name="TimeFrameGetPrice" func="yes" />
+        <KeyWord name="TimeFrameMode" func="yes" />
+        <KeyWord name="TimeFrameRestore" func="yes" />
+        <KeyWord name="TimeFrameSet" func="yes" />
+        <KeyWord name="TimeNum" func="yes" />
+        <KeyWord name="title" />
+        <KeyWord name="tooltip" />
+        <KeyWord name="TrimResultRows" func="yes" />
+        <KeyWord name="Trin" func="yes" />
+        <KeyWord name="TRIX" func="yes" />
+        <KeyWord name="Trough" func="yes" />
+        <KeyWord name="TroughBars" func="yes" />
+        <KeyWord name="True" />
+        <KeyWord name="TSF" func="yes" />
+        <KeyWord name="typeof" />
+        <KeyWord name="Ultimate" func="yes" />
+        <KeyWord name="UncIssues" func="yes" />
+        <KeyWord name="UncVolume" func="yes" />
+        <KeyWord name="V" />
+        <KeyWord name="ValueWhen" func="yes" />
+        <KeyWord name="VarGet" func="yes" />
+        <KeyWord name="VarGetText" func="yes" />
+        <KeyWord name="VarSet" func="yes" />
+        <KeyWord name="VarSetText" func="yes" />
+        <KeyWord name="Version" func="yes" />
+        <KeyWord name="VoiceCount" func="yes" />
+        <KeyWord name="VoiceSelect" func="yes" />
+        <KeyWord name="VoiceSetRate" func="yes" />
+        <KeyWord name="VoiceSetVolume" func="yes" />
+        <KeyWord name="VoiceWaitUntilDone" func="yes" />
+        <KeyWord name="Volume" />
+        <KeyWord name="while" />
+        <KeyWord name="WHITE_BRUSH" />
+        <KeyWord name="WHITE_PEN" />
+        <KeyWord name="Wilders" func="yes" />
+        <KeyWord name="WMA" func="yes" />
+        <KeyWord name="WriteIf" func="yes" />
+        <KeyWord name="WriteVal" func="yes" />
+        <KeyWord name="XYChartAddPoint" func="yes" />
+        <KeyWord name="XYChartSetAxis" func="yes" />
+        <KeyWord name="Year" func="yes" />
+        <KeyWord name="ZIG" func="yes" />
+    </AutoComplete>
+</NotepadPlus>
